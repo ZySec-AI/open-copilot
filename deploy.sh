@@ -53,7 +53,7 @@ PRIVATE_SECRET_KEY=
 ENABLE_GRAPHDB=True
 NEO4J_URI=http://localhost:7883
 NEO4J_USERNAME=neo4j
-NEO4J_PASSWORD=test
+NEO4J_PASSWORD=<set-your-value-here>
 EOL
   echo ".env file created with sample values. Please edit it with your actual values."
 }
